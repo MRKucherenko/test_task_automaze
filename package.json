@@ -1,0 +1,5 @@
+{
+  "name": "test_task_automaze",
+  "private": true,
+  "workspaces": ["server", "client"]
+}
